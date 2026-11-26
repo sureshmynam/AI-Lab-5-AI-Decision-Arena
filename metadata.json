@@ -1,0 +1,6 @@
+{
+  "name": "AI Decision Arena",
+  "description": "Rule-Based Expert System — Think Smart. Decide Better. Explain Everything.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
